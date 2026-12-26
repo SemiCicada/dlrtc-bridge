@@ -1,0 +1,10 @@
+# Build outputs
+dlrtc-bridge
+
+# Secrets, local env, and cached certificates
+.env
+.env.*
+certs/
+*.key
+*.crt
+*.pem

@@ -1,0 +1,43 @@
+name: DLRTC Bridge
+slug: dlrtc_bridge
+version: "1.0.0"
+description: Local WebRTC (DLRTC) to RTSP bridge for cloud-signaled IP cameras
+arch:
+  - amd64
+  - aarch64
+startup: services
+boot: auto
+init: false
+host_network: true
+options:
+  api_base_url: ""
+  email: ""
+  password: ""
+  api_app_id: 1
+  api_app_sn: ""
+  api_version: ""
+  api_country: "US"
+  cert_cn: ""
+  device_mac: ""
+  device_sn: ""
+  mqtt_host: ""
+  mqtt_port: 8883
+  rtsp_port: 8554
+  rtsp_path: "/live"
+  timezone: "UTC"
+schema:
+  api_base_url: url
+  email: email
+  password: password
+  api_app_id: int?
+  api_app_sn: str?
+  api_version: str?
+  api_country: str?
+  cert_cn: str?
+  device_mac: str?
+  device_sn: str?
+  mqtt_host: str?
+  mqtt_port: int?
+  rtsp_port: port
+  rtsp_path: str
+  timezone: str
